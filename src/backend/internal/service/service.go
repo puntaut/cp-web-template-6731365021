@@ -23,14 +23,14 @@ type GreetService interface {
 type DefaultService struct {
 	healthService HealthService
 	fooBarService FooBarService
-	greetService GreetService
+	greetService  GreetService
 }
 
 func NewDefaultService(healthService HealthService, fooBarService FooBarService, greetService GreetService) *DefaultService {
 	return &DefaultService{
 		healthService: healthService,
 		fooBarService: fooBarService,
-		greetService: greetService,
+		greetService:  greetService,
 	}
 }
 
