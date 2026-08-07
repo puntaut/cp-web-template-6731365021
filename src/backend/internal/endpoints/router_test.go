@@ -109,7 +109,6 @@ func TestGreetRouterRegister(t *testing.T) {
 	appService.AssertExpectations(t)
 }
 
-
 func performRequest(t *testing.T, app *fiber.App, method, path string) *http.Response {
 	t.Helper()
 
